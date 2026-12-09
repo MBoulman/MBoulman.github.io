@@ -16,6 +16,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/etsiiviajes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/etsiiviajes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/etsiiviajes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/etsiiviajes/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/etsii-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/etsii-7.jpg</image:loc></image:image>
@@ -29,6 +32,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/disipador-termico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/disipador-termico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/heat-sink-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/disipador-termico/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/dis-final-temp.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/dis-sin-temp.jpg</image:loc></image:image>
@@ -47,6 +53,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/metodos-numericos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/metodos-numericos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/numerical-methods-python/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/metodos-numericos/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mn-hero.gif</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mn-p1_errores.jpg</image:loc></image:image>
@@ -66,18 +75,27 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/mef-barra-axial/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/mef-barra-axial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/fem-axial-bar-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/mef-barra-axial/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mef-desplazamientos.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mef-funbase.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/sistema-de-muelles-1d/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/sistema-de-muelles-1d/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/1d-spring-system-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/sistema-de-muelles-1d/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mu-sistema.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mu-ejercicio.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/grua-de-puerto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/grua-de-puerto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/harbour-crane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/grua-de-puerto/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/grua-montaje.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/grua-esquema.jpg</image:loc></image:image>
@@ -95,6 +113,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/automatizacion-neumatica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/automatizacion-neumatica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/pneumatic-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/automatizacion-neumatica/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/neu-fase1.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/neu-fase2.jpg</image:loc></image:image>
@@ -108,6 +129,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/programacion-plc/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/programacion-plc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/siemens-plc-programming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/programacion-plc/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/plc-n3.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/plc-n1.png</image:loc></image:image>
@@ -126,6 +150,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/control-de-calidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-de-calidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/machine-vision-quality-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-de-calidad/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/qc-modelo.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/qc-sopas.png</image:loc></image:image>
@@ -139,6 +166,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/control-numerico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-numerico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/cnc-milling-g-code/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-numerico/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/cnc-final-color.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/cnc-plano.jpg</image:loc></image:image>
@@ -156,6 +186,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/pala-cargadora/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/pala-cargadora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/wheel-loader-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/pala-cargadora/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/exc-foto.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/exc-tray-brazo.jpg</image:loc></image:image>
@@ -171,6 +204,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/analisis-cinematico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/analisis-cinematico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/planar-mechanism-kinematics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/analisis-cinematico/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mec-enunciado2.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mec-cinematica.png</image:loc></image:image>
@@ -178,6 +214,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/puerta-de-garaje/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/puerta-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/garage-door-dynamics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/puerta-de-garaje/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/pg-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/pg-resultados.png</image:loc></image:image>
@@ -185,6 +224,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/varilla-en-aro-lagrange/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/varilla-en-aro-lagrange/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/rod-on-a-ring-lagrange/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/varilla-en-aro-lagrange/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/var-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/var-resultados.png</image:loc></image:image>
@@ -192,6 +234,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/barra-ranurada-con-muelle/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/barra-ranurada-con-muelle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/slotted-link-mechanism/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/barra-ranurada-con-muelle/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/m4-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/m4-resultados.png</image:loc></image:image>
@@ -199,6 +244,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/regresion-lineal-simple/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-lineal-simple/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/simple-linear-regression-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-lineal-simple/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r-cuerpo.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r-diagnosis.png</image:loc></image:image>
@@ -207,6 +255,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/transformaciones-y-modelos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/transformaciones-y-modelos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/regression-transformations-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/transformaciones-y-modelos/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r2-michigan.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r2-educacion.png</image:loc></image:image>
@@ -217,6 +268,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/regresion-lineal-multiple/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-lineal-multiple/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/multiple-linear-regression-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-lineal-multiple/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r3-crimes.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r3-fev.png</image:loc></image:image>
@@ -226,12 +280,18 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/regresion-variables-cualitativas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-variables-cualitativas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/regression-categorical-variables-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-variables-cualitativas/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r4-cpu.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r4-bebes.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/multicolinealidad-paradoja-simpson/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/multicolinealidad-paradoja-simpson/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/multicollinearity-simpsons-paradox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/multicolinealidad-paradoja-simpson/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r5-lirios.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r5-quesos.png</image:loc></image:image>
@@ -240,6 +300,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/analisis-de-la-varianza/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/analisis-de-la-varianza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/anova-design-of-experiments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/analisis-de-la-varianza/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/r6-bacterias.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/r6-quimicos.png</image:loc></image:image>
@@ -248,6 +311,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/arana-robot-klann/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/arana-robot-klann/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/klann-spider-robot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/arana-robot-klann/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/ar-explosionado.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/ar-transmision.jpg</image:loc></image:image>
@@ -259,6 +325,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/depositos-en-serie/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/depositos-en-serie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/two-tank-system-dynamics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/depositos-en-serie/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/ds-esquema.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/ds-polos.png</image:loc></image:image>
@@ -266,6 +335,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/control-bucle-cerrado/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-bucle-cerrado/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/closed-loop-level-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-bucle-cerrado/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/ds2-esquema.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/ds2-respuestas.png</image:loc></image:image>
@@ -274,6 +346,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/biela-manivela/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/biela-manivela/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/slider-crank-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/biela-manivela/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/bm-app.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/bm-relacion.png</image:loc></image:image>
@@ -281,6 +356,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/laboratorio-de-fluidos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/laboratorio-de-fluidos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/fluid-mechanics-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/laboratorio-de-fluidos/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/fl-caudal.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/fl-chorro.png</image:loc></image:image>
@@ -288,6 +366,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/rueda-bicicleta-mef/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/rueda-bicicleta-mef/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/bicycle-wheel-fea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/rueda-bicicleta-mef/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/rd-portada.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/rd-perfil-abierto.png</image:loc></image:image>
@@ -301,6 +382,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/union-bimetalica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/union-bimetalica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/bimetallic-joint-ansys/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/union-bimetalica/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/bm3-geometria.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/bm3-temp1.jpg</image:loc></image:image>
@@ -313,11 +397,17 @@
   </url>
   <url>
     <loc>https://mboulman.com/articulos/espejismo-del-aula/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/espejismo-del-aula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/illusion-of-learning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/espejismo-del-aula/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/art-hawking-nasa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/ciclo-rankine-organico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/ciclo-rankine-organico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/organic-rankine-cycle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/ciclo-rankine-organico/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/orc-ciclo.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/orc-parametrico.png</image:loc></image:image>
@@ -328,6 +418,9 @@
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/motor-diesel/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/motor-diesel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/diesel-engine-test-bench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/motor-diesel/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mt-balance.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mt-reparto.jpg</image:loc></image:image>
@@ -339,18 +432,265 @@
   </url>
   <url>
     <loc>https://mboulman.com/articulos/cuando-nadie-quiere-liderar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/cuando-nadie-quiere-liderar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/when-nobody-wants-to-lead/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/cuando-nadie-quiere-liderar/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/art-plazo.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/articulos/ia-en-ingenieria/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/ia-en-ingenieria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/ai-in-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/ia-en-ingenieria/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/art-kay.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/art-ia-topologia.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mboulman.com/articulos/dilema-de-la-cuerda/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/dilema-de-la-cuerda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/ringelmann-effect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/dilema-de-la-cuerda/"/>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/art-cuerda.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/etsiiviajes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/etsiiviajes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/etsiiviajes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/etsiiviajes/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/heat-sink-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/disipador-termico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/heat-sink-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/disipador-termico/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/numerical-methods-python/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/metodos-numericos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/numerical-methods-python/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/metodos-numericos/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/fem-axial-bar-matlab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/mef-barra-axial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/fem-axial-bar-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/mef-barra-axial/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/1d-spring-system-matlab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/sistema-de-muelles-1d/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/1d-spring-system-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/sistema-de-muelles-1d/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/harbour-crane/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/grua-de-puerto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/harbour-crane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/grua-de-puerto/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/pneumatic-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/automatizacion-neumatica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/pneumatic-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/automatizacion-neumatica/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/siemens-plc-programming/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/programacion-plc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/siemens-plc-programming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/programacion-plc/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/machine-vision-quality-control/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-de-calidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/machine-vision-quality-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-de-calidad/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/cnc-milling-g-code/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-numerico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/cnc-milling-g-code/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-numerico/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/wheel-loader-simulation/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/pala-cargadora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/wheel-loader-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/pala-cargadora/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/planar-mechanism-kinematics/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/analisis-cinematico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/planar-mechanism-kinematics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/analisis-cinematico/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/garage-door-dynamics/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/puerta-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/garage-door-dynamics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/puerta-de-garaje/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/rod-on-a-ring-lagrange/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/varilla-en-aro-lagrange/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/rod-on-a-ring-lagrange/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/varilla-en-aro-lagrange/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/slotted-link-mechanism/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/barra-ranurada-con-muelle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/slotted-link-mechanism/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/barra-ranurada-con-muelle/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/simple-linear-regression-r/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-lineal-simple/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/simple-linear-regression-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-lineal-simple/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/regression-transformations-r/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/transformaciones-y-modelos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/regression-transformations-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/transformaciones-y-modelos/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/multiple-linear-regression-r/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-lineal-multiple/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/multiple-linear-regression-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-lineal-multiple/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/regression-categorical-variables-r/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/regresion-variables-cualitativas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/regression-categorical-variables-r/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/regresion-variables-cualitativas/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/multicollinearity-simpsons-paradox/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/multicolinealidad-paradoja-simpson/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/multicollinearity-simpsons-paradox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/multicolinealidad-paradoja-simpson/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/anova-design-of-experiments/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/analisis-de-la-varianza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/anova-design-of-experiments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/analisis-de-la-varianza/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/klann-spider-robot/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/arana-robot-klann/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/klann-spider-robot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/arana-robot-klann/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/two-tank-system-dynamics/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/depositos-en-serie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/two-tank-system-dynamics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/depositos-en-serie/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/closed-loop-level-control/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/control-bucle-cerrado/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/closed-loop-level-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/control-bucle-cerrado/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/slider-crank-matlab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/biela-manivela/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/slider-crank-matlab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/biela-manivela/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/fluid-mechanics-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/laboratorio-de-fluidos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/fluid-mechanics-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/laboratorio-de-fluidos/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/bicycle-wheel-fea/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/rueda-bicicleta-mef/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/bicycle-wheel-fea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/rueda-bicicleta-mef/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/bimetallic-joint-ansys/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/union-bimetalica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/bimetallic-joint-ansys/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/union-bimetalica/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/articles/illusion-of-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/espejismo-del-aula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/illusion-of-learning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/espejismo-del-aula/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/organic-rankine-cycle/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/ciclo-rankine-organico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/organic-rankine-cycle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/ciclo-rankine-organico/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/projects/diesel-engine-test-bench/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/proyectos/motor-diesel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/projects/diesel-engine-test-bench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/proyectos/motor-diesel/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/articles/when-nobody-wants-to-lead/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/cuando-nadie-quiere-liderar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/when-nobody-wants-to-lead/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/cuando-nadie-quiere-liderar/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/articles/ai-in-engineering/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/ia-en-ingenieria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/ai-in-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/ia-en-ingenieria/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://mboulman.com/en/articles/ringelmann-effect/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mboulman.com/articulos/dilema-de-la-cuerda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mboulman.com/en/articles/ringelmann-effect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mboulman.com/articulos/dilema-de-la-cuerda/"/>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
