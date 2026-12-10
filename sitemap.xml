@@ -125,7 +125,7 @@
     <image:image><image:loc>https://mboulman.com/img/neu-modif.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/neu-smc1.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/neu-smc2.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/neu-poster.jpg</video:thumbnail_loc><video:title>Simulación del circuito: los tres cilindros completan la secuencia A+B+C+C−A−B−</video:title><video:description>Simulación del circuito: los tres cilindros completan la secuencia A+B+C+C−A−B−. Pulsa para reproducir.</video:description><video:content_loc>https://mboulman.com/img/neu-sim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/neu-poster.jpg</video:thumbnail_loc><video:title>Simulación del circuito: los tres cilindros completan la secuencia A+B+C+C−A−B−</video:title><video:description>Simulación del circuito: los tres cilindros completan la secuencia A+B+C+C−A−B−. Pulsa para reproducir.</video:description><video:content_loc>https://mboulman.com/img/neu-sim.mp4</video:content_loc><video:duration>20</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/programacion-plc/</loc>
@@ -182,7 +182,7 @@
     <image:image><image:loc>https://mboulman.com/img/cnc-chaflanes.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/cnc-arcos.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/cnc-taladros.jpg</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/cnc-poster.jpg</video:thumbnail_loc><video:title>Simulación completa del mecanizado (1 min 46 s).</video:title><video:description>Simulación completa del mecanizado (1 min 46 s).</video:description><video:content_loc>https://mboulman.com/img/cnc-sim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/cnc-poster.jpg</video:thumbnail_loc><video:title>Simulación completa del mecanizado (1 min 46 s).</video:title><video:description>Simulación completa del mecanizado (1 min 46 s).</video:description><video:content_loc>https://mboulman.com/img/cnc-sim.mp4</video:content_loc><video:duration>106</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/pala-cargadora/</loc>
@@ -200,7 +200,7 @@
     <image:image><image:loc>https://mboulman.com/img/exc-sh2.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/exc-interfaz.jpg</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/exc-interfaz2.jpg</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/exc-mixto.jpg</video:thumbnail_loc><video:title>Animación del modelo mixto: el cilindro SH2 vuelca la cuchara y la devuelve, y después SH1 sube</video:title><video:description>Animación del modelo mixto: el cilindro SH2 vuelca la cuchara y la devuelve, y después SH1 sube y baja el brazo (1 min 13 s).</video:description><video:content_loc>https://mboulman.com/img/exc-mixto.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/exc-mixto.jpg</video:thumbnail_loc><video:title>Animación del modelo mixto: el cilindro SH2 vuelca la cuchara y la devuelve, y después SH1 sube</video:title><video:description>Animación del modelo mixto: el cilindro SH2 vuelca la cuchara y la devuelve, y después SH1 sube y baja el brazo (1 min 13 s).</video:description><video:content_loc>https://mboulman.com/img/exc-mixto.mp4</video:content_loc><video:duration>73</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/analisis-cinematico/</loc>
@@ -210,7 +210,7 @@
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/mec-enunciado2.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/mec-cinematica.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/mec-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa: el punto B se mueve adelante y atrás y arrastra al resto de</video:title><video:description>Animación generada por el programa: el punto B se mueve adelante y atrás y arrastra al resto del mecanismo.</video:description><video:content_loc>https://mboulman.com/img/mec-anim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/mec-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa: el punto B se mueve adelante y atrás y arrastra al resto de</video:title><video:description>Animación generada por el programa: el punto B se mueve adelante y atrás y arrastra al resto del mecanismo.</video:description><video:content_loc>https://mboulman.com/img/mec-anim.mp4</video:content_loc><video:duration>33</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/puerta-de-garaje/</loc>
@@ -220,7 +220,7 @@
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/pg-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/pg-resultados.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/pg-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa: el brazo OB (rojo) sube hasta la vertical y la puerta AB (v</video:title><video:description>Animación generada por el programa: el brazo OB (rojo) sube hasta la vertical y la puerta AB (verde) termina horizontal, con el rodillo A al final de la guía.</video:description><video:content_loc>https://mboulman.com/img/pg-anim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/pg-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa: el brazo OB (rojo) sube hasta la vertical y la puerta AB (v</video:title><video:description>Animación generada por el programa: el brazo OB (rojo) sube hasta la vertical y la puerta AB (verde) termina horizontal, con el rodillo A al final de la guía.</video:description><video:content_loc>https://mboulman.com/img/pg-anim.mp4</video:content_loc><video:duration>7</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/varilla-en-aro-lagrange/</loc>
@@ -230,7 +230,7 @@
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/var-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/var-resultados.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/var-anim.jpg</video:thumbnail_loc><video:title>Primeros 16 s de la simulación: el extremo A (rojo) desliza por el aro, la varilla oscila y el </video:title><video:description>Primeros 16 s de la simulación: el extremo A (rojo) desliza por el aro, la varilla oscila y el rozamiento la lleva al reposo colgando en vertical. La línea verde es la trayectoria del extremo B.</video:description><video:content_loc>https://mboulman.com/img/var-anim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/var-anim.jpg</video:thumbnail_loc><video:title>Primeros 16 s de la simulación: el extremo A (rojo) desliza por el aro, la varilla oscila y el </video:title><video:description>Primeros 16 s de la simulación: el extremo A (rojo) desliza por el aro, la varilla oscila y el rozamiento la lleva al reposo colgando en vertical. La línea verde es la trayectoria del extremo B.</video:description><video:content_loc>https://mboulman.com/img/var-anim.mp4</video:content_loc><video:duration>16</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/barra-ranurada-con-muelle/</loc>
@@ -240,7 +240,7 @@
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://mboulman.com/img/m4-enunciado.png</image:loc></image:image>
     <image:image><image:loc>https://mboulman.com/img/m4-resultados.png</image:loc></image:image>
-    <video:video><video:thumbnail_loc>https://mboulman.com/img/m4-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa (20 s, a velocidad real): barra ranurada CB en rojo, desliza</video:title><video:description>Animación generada por el programa (20 s, a velocidad real): barra ranurada CB en rojo, deslizador A en verde, manivela OA en azul y biela DB en magenta.</video:description><video:content_loc>https://mboulman.com/img/m4-anim.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://mboulman.com/img/m4-anim.jpg</video:thumbnail_loc><video:title>Animación generada por el programa (20 s, a velocidad real): barra ranurada CB en rojo, desliza</video:title><video:description>Animación generada por el programa (20 s, a velocidad real): barra ranurada CB en rojo, deslizador A en verde, manivela OA en azul y biela DB en magenta.</video:description><video:content_loc>https://mboulman.com/img/m4-anim.mp4</video:content_loc><video:duration>20</video:duration></video:video>
   </url>
   <url>
     <loc>https://mboulman.com/proyectos/regresion-lineal-simple/</loc>
